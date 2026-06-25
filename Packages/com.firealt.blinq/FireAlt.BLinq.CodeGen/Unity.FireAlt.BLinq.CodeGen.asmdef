@@ -1,0 +1,24 @@
+{
+    "name": "Unity.FireAlt.BLinq.CodeGen",
+    "rootNamespace": "FireAlt.BLinq.CodeGen",
+    "references": [
+        "FireAlt.BLinq"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Mono.Cecil.dll",
+        "Mono.Cecil.Rocks.dll",
+        "Mono.Cecil.Pdb.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "BLINQ_ILPP_PROFILE"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

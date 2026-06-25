@@ -1,0 +1,38 @@
+{
+    "name": "FireAlt.BLinq",
+    "rootNamespace": "FireAlt.BLinq",
+    "references": [
+        "Unity.Mathematics",
+        "Unity.Burst",
+        "Unity.Collections",
+        "Unity.Entities",
+        "Unity.Mathematics.Extensions",
+        "FireAlt.Core",
+        "BovineLabs.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.entities",
+            "expression": "",
+            "define": "ENTITIES"
+        },
+        {
+            "name": "com.firealt.krascore",
+            "expression": "",
+            "define": "FA_CORE"
+        },
+        {
+            "name": "com.bovinelabs.core",
+            "expression": "",
+            "define": "BL_CORE"
+        }
+    ],
+    "noEngineReferences": false
+}
